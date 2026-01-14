@@ -1,0 +1,221 @@
+/* BASIC BODY */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: #000;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+.section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #0f0f0f, #000);
+  overflow: hidden;
+}
+
+/* GLITCH TITLE */
+.title {
+  font-size: 5rem;
+  color: #0ff;
+  position: relative;
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 0 #0ff, -2px 0 #f0f, 0 0 #0ff; }
+  20% { text-shadow: -2px 2px #0ff, 2px -2px #f0f, 0 0 #0ff; }
+  40% { text-shadow: 2px -2px #0ff, -2px 2px #f0f, 0 0 #0ff; }
+  60% { text-shadow: -2px -2px #0ff, 2px 2px #f0f, 0 0 #0ff; }
+  80% { text-shadow: 2px 0 #0ff, -2px 0 #f0f, 0 0 #0ff; }
+  100% { text-shadow: -2px 2px #0ff, 2px -2px #f0f, 0 0 #0ff; }
+}
+
+/* TYPING SUBTITLE */
+.subtitle {
+  font-size: 1.8rem;
+  color: #0ff;
+  letter-spacing: 3px;
+  overflow: hidden;
+  border-right: 2px solid #0ff;
+  white-space: nowrap;
+  display: inline-block;
+  animation: typing 6s steps(80) forwards, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 40px;
+  padding: 15px 40px;
+  background: transparent;
+  border: 2px solid #00ffff;
+  color: #00ffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.btn:hover {
+  background: #00ffff;
+  color: #000;
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 5px #0ff; }
+  50% { box-shadow: 0 0 20px #0ff, 0 0 40px #0ff; }
+  100% { box-shadow: 0 0 5px #0ff; }
+}
+
+/* PROFILE PHOTO */
+.profile {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.profile h2 {
+  color: #0ff;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.profile-photo img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #0ff;
+  box-shadow: 0 0 15px #0ff, 0 0 30px #0ff;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* SECTION HEADINGS */
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2,
+.github-section h2 {
+  color: #0ff;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+/* SKILLS */
+.skill-badges span {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #00ffff;
+  color: #000;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.skill-badges span:hover {
+  background: #0ff;
+  transform: scale(1.1);
+}
+
+/* GITHUB REPOS */
+.github-section {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.repo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.repo-card {
+  background: #111;
+  border: 2px solid #0ff;
+  padding: 18px;
+  max-width: 300px;
+  flex: 1 1 250px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #0ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: flicker 2s infinite;
+}
+
+@keyframes flicker {
+  0%, 19%, 21%, 50%, 100% { box-shadow: 0 0 10px #0ff, 0 0 20px #0ff; }
+  20%, 51%, 70% { box-shadow: 0 0 2px #0ff, 0 0 4px #0ff; }
+}
+
+.repo-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.25rem;
+}
+
+.repo-card p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* CONTACT ICONS */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.contact-icons a img {
+  width: 40px;
+  height: 40px;
+  filter: invert(80%) sepia(90%) saturate(5000%) hue-rotate(180deg) brightness(1.1);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.contact-icons a:hover img {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 8px #0ff);
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  padding: 15px;
+  color: #0ff;
+}
+
+a {
+  color: #0ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
