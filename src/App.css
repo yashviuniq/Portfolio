@@ -219,3 +219,50 @@ a {
 a:hover {
   text-decoration: underline;
 }
+/* ---------- MOBILE RESPONSIVE FIX ---------- */
+@media (max-width: 768px) {
+
+  .section {
+    padding: 60px 20px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    letter-spacing: 1px;
+    width: 100%;
+    border-right: none;
+    white-space: normal;
+    animation: none;
+  }
+
+  .btn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 14px;
+  }
+
+  .profile-photo img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .repo-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .repo-card {
+    max-width: 100%;
+  }
+
+  .contact-icons img {
+    width: 32px;
+    height: 32px;
+  }
+
+}

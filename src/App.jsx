@@ -16,6 +16,7 @@ export default function App() {
         >
           YASHVI THAKKAR
         </motion.h1>
+
         <motion.h2
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -24,11 +25,14 @@ export default function App() {
         >
           Web Developer • Python • PHP • Game Developer • HTML • CSS • JavaScript • React
         </motion.h2>
+
         <motion.button
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}
           className="btn"
-          onClick={() => document.getElementById("profile").scrollIntoView({ behavior: "smooth" })}
+          onClick={() =>
+            document.getElementById("profile").scrollIntoView({ behavior: "smooth" })
+          }
         >
           Enter My World
         </motion.button>
@@ -38,9 +42,9 @@ export default function App() {
       <section id="profile" className="section profile">
         <h2>Profile</h2>
         <div className="profile-photo">
-          <img 
-            src="https://cdn.pixabay.com/photo/2021/01/04/10/41/icon-5887126_1280.png" 
-            alt="Yashvi Thakkar" 
+          <img
+            src="https://cdn.pixabay.com/photo/2021/01/04/10/41/icon-5887126_1280.png"
+            alt="Yashvi Thakkar"
           />
         </div>
       </section>
@@ -49,7 +53,7 @@ export default function App() {
       <section id="about" className="section about">
         <h2>About Me</h2>
         <p>
-          Hi! I am Yashvi Thakkar. I build web apps and small games.  
+          Hi! I am Yashvi Thakkar. I build web apps and small games.
           Some of my projects include:
         </p>
         <ul>
@@ -81,35 +85,43 @@ export default function App() {
       </section>
 
       {/* CONTACT */}
-<section id="contact" className="section contact">
-  <h2>Contact Me</h2>
-  <p>Email: 24thakkary@rbunagpur.in</p>
-  <div className="contact-icons">
-    <a 
-      href="https://github.com/yashviuniq" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      title="GitHub"
-    >
-      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" />
-    </a>
-    <a 
-      href="https://www.linkedin.com/in/yashvi-thakkar-04387128a/" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      title="LinkedIn"
-    >
-      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" />
-    </a>
-    <a 
-      href="mailto:24thakkary@rbunagpur.in" 
-      title="Email"
-    >
-      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email" />
-    </a>
-  </div>
-</section>
+      <section id="contact" className="section contact">
+        <h2>Contact Me</h2>
+        <p>Email: 24thakkary@rbunagpur.in</p>
 
+        <div className="contact-icons">
+          <a
+            href="https://github.com/yashviuniq"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="GitHub"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg"
+              alt="GitHub"
+            />
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/yashvi-thakkar-04387128a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="LinkedIn"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg"
+              alt="LinkedIn"
+            />
+          </a>
+
+          <a href="mailto:24thakkary@rbunagpur.in" title="Email">
+            <img
+              src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg"
+              alt="Email"
+            />
+          </a>
+        </div>
+      </section>
 
       {/* FOOTER */}
       <footer className="footer">
